@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="KIVA Coffee - Özenle seçilmiş kahveler, taze fırından çıkmış lezzetler ve sıcak bir atmosfer.">
+  <title>KIVA Coffee</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">
+    <p>Haftalık kavrum: Etiyopya Natural · Dünya Kahve Günü menüsü</p>
+    <a href="#menu">Sezonluk tatları keşfet <span>→</span></a>
+  </div>
+  <header class="header" id="header">
+    <a class="brand" href="#hero" aria-label="KIVA Coffee ana sayfa">
+      <span class="brand-mark">K</span>
+      <span>KIVA</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Ana navigasyon">
+      <a href="#menu">Menü</a>
+      <a href="#experience">Deneyim</a>
+      <a href="#story">Hikayemiz</a>
+      <a href="#location">Konum</a>
+    </nav>
+    <a class="header-action" href="#location">Masanı ayır <span>↗</span></a>
+    <button class="menu-button" id="menuButton" type="button" aria-label="Menüyü aç" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Günlük kahve ritüeli</p>
+        <h1>Günün yavaş<br><em>geçsin.</em></h1>
+        <p class="hero-text">Özenle seçilmiş çekirdekler, rahat bir atmosfer ve sıradanlıktan uzak tariflerle gününü biraz daha iyi yap.</p>
+        <div class="hero-actions">
+          <a class="button" href="#menu">Menüyü keşfet <span>↗</span></a>
+          <a class="hero-secondary" href="#story">KIVA'yı tanı <span>→</span></a>
+        </div>
+        <div class="hero-proof">
+          <div class="proof-avatars"><span>EA</span><span>MK</span><span>+2k</span></div>
+          <p><strong>4.9/5</strong><br>Misafir memnuniyeti</p>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="KIVA Coffee kahve illüstrasyonu">
+        <img class="hero-photo" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&amp;fit=crop&amp;w=1400&amp;q=90" alt="Ahşap masada sıcak kahve">
+        <div class="hero-photo-shade"></div>
+        <div class="sun"></div>
+        <div class="cup">
+          <div class="coffee"></div>
+          <div class="handle"></div>
+        </div>
+        <div class="saucer"></div>
+        <div class="steam steam-one"></div>
+        <div class="steam steam-two"></div>
+        <div class="bean bean-one"></div>
+        <div class="bean bean-two"></div>
+        <div class="bean bean-three"></div>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Favoriler</p>
+          <h2>Hangi ruh halindesin?</h2>
+        </div>
+        <div class="section-intro">
+          <p>Mevsime göre özenle seçilen çekirdekler, dengeli demleme ve küçük atölye dokunuşlarıyla hazırlanır.</p>
+          <span>9 öneri · Ev yapımı şuruplar · Alternatif sütler</span>
+        </div>
+      </div>
+      <div class="menu-tabs" role="tablist" aria-label="Menü kategorileri">
+        <button class="active" type="button" data-filter="all">Tümü</button>
+        <button type="button" data-filter="classic">Klasikler</button>
+        <button type="button" data-filter="cold">Soğuklar</button>
+        <button type="button" data-filter="special">Özel Tatlar</button>
+      </div>
+      <div class="cards">
+        <article class="card card-yellow" data-category="classic">
+          <div class="card-top"><span>01</span><span>Klasik</span></div>
+          <div class="drink drink-latte"><span></span></div>
+          <h3>Vanilya Latte</h3>
+          <p>Espresso · Vanilya · Süt</p>
+          <div class="card-meta"><span>Hafif tatlı</span><strong>₺145</strong></div>
+        </article>
+        <article class="card card-green" data-category="cold">
+          <div class="card-top"><span>02</span><span>Serin</span></div>
+          <div class="drink drink-cold"><span></span></div>
+          <h3>Soğuk Demleme</h3>
+          <p>Kolombiya · Buz · Portakal</p>
+          <div class="card-meta"><span>Meyveli</span><strong>₺155</strong></div>
+        </article>
+        <article class="card card-coral" data-category="special">
+          <div class="card-top"><span>03</span><span>Cesur</span></div>
+          <div class="drink drink-mocha"><span></span></div>
+          <h3>Karamel Mocha</h3>
+          <p>Espresso · Kakao · Karamel</p>
+          <div class="card-meta"><span>Zengin</span><strong>₺165</strong></div>
+        </article>
+        <article class="card card-blue" data-category="classic">
+          <div class="card-top"><span>04</span><span>Sade</span></div>
+          <div class="drink drink-espresso"><span></span></div>
+          <h3>Filtre Espresso</h3>
+          <p>Etiyopya · Çikolata · Narenciye</p>
+          <div class="card-meta"><span>Dengeli</span><strong>₺125</strong></div>
+        </article>
+        <article class="card card-pink" data-category="special">
+          <div class="card-top"><span>05</span><span>Mevsimlik</span></div>
+          <div class="drink drink-matcha"><span></span></div>
+          <h3>Çilekli Matcha</h3>
+          <p>Matcha · Çilek · Vanilya sütü</p>
+          <div class="card-meta"><span>Notlu</span><strong>₺175</strong></div>
+        </article>
+        <article class="card card-lilac" data-category="cold">
+          <div class="card-top"><span>06</span><span>Şık</span></div>
+          <div class="drink drink-tonic"><span></span></div>
+          <h3>Espresso Tonic</h3>
+          <p>Espresso · Tonik · Acı portakal</p>
+          <div class="card-meta"><span>Canlı</span><strong>₺160</strong></div>
+        </article>
+        <article class="card card-olive" data-category="classic">
+          <div class="card-top"><span>07</span><span>İpeksi</span></div>
+          <div class="drink drink-flat-white"><span></span></div>
+          <h3>Flat White</h3>
+          <p>Ristretto · Çift shot · Yoğun süt</p>
+          <div class="card-meta"><span>Yoğun</span><strong>₺150</strong></div>
+        </article>
+        <article class="card card-sky" data-category="cold">
+          <div class="card-top"><span>08</span><span>Ferah</span></div>
+          <div class="drink drink-nitro"><span></span></div>
+          <h3>Nitro Cold Brew</h3>
+          <p>Nitro buz · Kakao · Vanilya</p>
+          <div class="card-meta"><span>Köpüklü</span><strong>₺170</strong></div>
+        </article>
+        <article class="card card-amber" data-category="special">
+          <div class="card-top"><span>09</span><span>Sezonluk</span></div>
+          <div class="drink drink-pumpkin"><span></span></div>
+          <h3>Balkabağı Spice Latte</h3>
+          <p>Espresso · Balkabağı · Tarçın</p>
+          <div class="card-meta"><span>Baharatlı</span><strong>₺180</strong></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="experience" id="experience">
+      <div class="experience-heading">
+        <p class="eyebrow">KIVA deneyimi</p>
+        <h2>Her fincanda<br><em>bir keşif.</em></h2>
+      </div>
+      <div class="experience-grid">
+        <article>
+          <span class="feature-number">01</span>
+          <h3>Dikkatle seçilmiş çekirdekler</h3>
+          <p>Etiyopya'dan Kolombiya'ya, her mevsim kendine özgü çiftliklerden sezonluk kahveler seçiyoruz.</p>
+        </article>
+        <article>
+          <span class="feature-number">02</span>
+          <h3>Taze kavrulmuş denge</h3>
+          <p>Her hafta küçük partiler halinde kavuruyor, çekirdeklerin doğal aromalarını koruyoruz.</p>
+        </article>
+        <article>
+          <span class="feature-number">03</span>
+          <h3>Alışılmışın dışında tatlar</h3>
+          <p>Geleneksel tarifleri yerel meyveler ve sezona uygun aromalarla özgün bir hale getiriyoruz.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="KIVA Coffee istatistikleri">
+      <div><strong>12</strong><span>Orijinal tarif</span></div>
+      <div><strong>7</strong><span>Kaynak çiftlik</span></div>
+      <div><strong>4.9</strong><span>Misafir puanı</span></div>
+      <div><strong>08:00</strong><span>İlk demler</span></div>
+    </section>
+
+    <section class="story" id="story">
+      <div class="story-image">
+        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&amp;fit=crop&amp;w=1400&amp;q=90" alt="KIVA Coffee iç mekan atmosferi">
+        <div class="story-badge"><strong>2022</strong><span>İlk günümüzden beri</span></div>
+      </div>
+      <div class="story-copy">
+        <p class="eyebrow">KIVA'nın hikayesi</p>
+        <h2>Küçük ama<br><em>unutulmaz.</em></h2>
+        <p>2022'de bir sokak, dört masa ve iyi kahve hayaliyle başladık. Bugün aynı tutkuyla; sıcak, samimi ve her zaman meraklı bir mekanız. KIVA, kahvenin yanında insanın da yavaşlayıp kendine alan açtığı bir durak.</p>
+        <div class="story-milestones">
+          <div><strong>2022</strong><span>İlk KIVA kapısını açtı</span></div>
+          <div><strong>7</strong><span>Çiftlikten doğrudan tedarik</span></div>
+        </div>
+        <a class="text-link" href="#location">Bizi ziyaret et <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="testimonials">
+      <p class="eyebrow">Misafirlerimizden</p>
+      <blockquote>“Şehrin içindeki o küçük mola. Kahve sadeliğiyle etkileyici, atmosferiyle ise eve dönüş gibi.”</blockquote>
+      <div class="guest">
+        <div class="guest-avatar">EA</div>
+        <div><strong>Elif Arda</strong><span>İç mimar</span></div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="faq-heading">
+        <p class="eyebrow">Merak ettikleriniz</p>
+        <h2>Bilmeniz gerekenler.</h2>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>Çekirdekleriniz nereden geliyor?<span>+</span></summary>
+          <p>Etiyopya, Kolombiya ve Brezilya'daki küçük ölçekli çiftliklerle doğrudan çalışan üreticilerden mevsimlik çekirdekler seçiyoruz. Her partinin menşe, işleme yöntemi ve tadım notlarını kayıt altına alıyoruz.</p>
+        </details>
+        <details>
+          <summary>Bitkisel süt seçeneğiniz var mı?<span>+</span></summary>
+          <p>Yulaf, badem ve soya sütü seçeneklerimiz vardır. Hafif ilave ücret uygulanabilir; alerji ve intoleranslarınız için personelimizden destek alabilirsiniz.</p>
+        </details>
+        <details>
+          <summary>Grupta rezervasyon yapabiliyor muyum?<span>+</span></summary>
+          <p>Evet. 6 kişiye kadar masa rezervasyonlarını kabul ediyoruz. Daha büyük gruplar için bize bir gün önceden ulaşmanız yeterlidir.</p>
+        </details>
+        <details>
+          <summary>Evde demleme için kahve alabilir miyim?<span>+</span></summary>
+          <p>Tüm çekirdeklerimizi 250 g paketler halinde satın alabilir; filtre, moka potu veya French press için kavrum seçenekleriyle hazırlatabilirsiniz.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div>
+        <p class="eyebrow">KIVA günlüğü</p>
+        <h2>İlk demden haberdar ol.</h2>
+      </div>
+      <form id="newsletterForm">
+        <label class="sr-only" for="email">E-posta adresin</label>
+        <input id="email" name="email" type="email" placeholder="E-posta adresin" required>
+        <button type="submit" aria-label="E-posta ile kayıt ol">→</button>
+      </form>
+    </section>
+
+    <section class="location" id="location">
+      <p class="eyebrow">Bizi bul</p>
+      <h2>Bir kahveye bekleriz.</h2>
+      <div class="location-details">
+        <p><strong>Adres</strong><br>Karaköy, Bankalar Caddesi No: 18<br>34420 Beyoğlu / İstanbul</p>
+        <p><strong>Çalışma saatleri</strong><br>Pazartesi–Pazar 08:00–22:00<br>Mutfak servisleri 09:00–21:30</p>
+        <div class="location-actions">
+          <a class="button button-dark" href="https://maps.google.com" target="_blank" rel="noopener">Yol tarifi <span>↗</span></a>
+          <a class="location-phone" href="tel:+902121234567">+90 (212) 123 45 67</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#hero"><span class="brand-mark">K</span><span>KIVA</span></a>
+    <p>© 2026 KIVA Coffee</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
